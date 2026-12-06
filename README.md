@@ -1,7 +1,5 @@
 # Ammonia recovery from broiler-house exhaust: process and cost model
 
-MATLAB code for the article:
-
 The model follows one broiler house through each flock. It links the daily ammonia emission and ventilation of the house to an acid scrubber with bypass (a spray scrubber or a packed bed), the acid and ammonium sulphate balance, and the annual costs. It is run for three cases: a temperate (United States), a hot-arid (Gulf) and a tropical developing-country case.
 
 The run script reproduces all results of the article:
@@ -40,7 +38,3 @@ e = nh3_model('economics', p, 'us');   % one location: 'us', 'gulf' or 'developi
 ## Licence
 
 MIT Licence. See `LICENSE`.
-
-## Citation
-
-If you use this code, please cite the article above. Citation details are in `CITATION.cff`.

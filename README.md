@@ -2,8 +2,6 @@
 
 MATLAB code for the article:
 
-> Mahmud, T., & Sarker, S. Recovering ammonia from broiler-house exhaust as ammonium sulphate: a techno-economic and uncertainty analysis for three climates. Submitted to the *Journal of Environmental Management*.
-
 The model follows one broiler house through each flock. It links the daily ammonia emission and ventilation of the house to an acid scrubber with bypass (a spray scrubber or a packed bed), the acid and ammonium sulphate balance, and the annual costs. It is run for three cases: a temperate (United States), a hot-arid (Gulf) and a tropical developing-country case.
 
 The run script reproduces all results of the article:
